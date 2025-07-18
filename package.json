@@ -1,5 +1,5 @@
 {
-  "name": "monitoring-test",
+  "name": "amm-metagraph-testnet",
   "version": "1.0.0",
   "main": "index.js",
   "license": "MIT",
@@ -13,7 +13,7 @@
     "list-services": "pm2 list"
   },
   "dependencies": {
-    "@constellation-network/metagraph-monitoring-service": "^0.5.1",
+    "@constellation-network/metagraph-monitoring-service": "^0.7.0",
     "commander": "^12.0.0",
     "typescript": "^5.4.5"
   },
