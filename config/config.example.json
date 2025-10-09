@@ -20,7 +20,8 @@
           "cli": 9102
         },
         "additional_env_variables": [],
-        "seedlist": {}
+        "seedlist": {},
+        "allowance_list": {}
       },
       "cl1": {
         "ignore_layer": false,
@@ -30,7 +31,8 @@
           "cli": 9202
         },
         "additional_env_variables": [],
-        "seedlist": {}
+        "seedlist": {},
+        "allowance_list": {}
       },
       "dl1": {
         "ignore_layer": true,
@@ -40,7 +42,8 @@
           "cli": 9302
         },
         "additional_env_variables": [],
-        "seedlist": {}
+        "seedlist": {},
+        "allowance_list": {}
       }
     },
     "nodes": [
